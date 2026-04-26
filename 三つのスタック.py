@@ -1,26 +1,4 @@
-class Stack():
-    def __init__(self):
-        self._stack = []
-
-    def push(self,x):
-        self._stack.append(x)
-
-    def pop(self):
-        if self.is_empty():
-            return None
-        
-        return self._stack.pop()
-
-    def is_empty(self):
-        return len(self._stack) == 0     #スタックが空ならTrueを返す
-    
-    def size(self):
-        return len(self._stack)
-    
-    def print_from_top(self):
-        if not self.is_empty():
-            for i in range(self.size()-1,-1,-1):
-                print(self._stack[i])
+from stack import Stack
     
 #与えられる指示の回数 
 N = int(input())
